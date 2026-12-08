@@ -2,7 +2,7 @@ module github.com/tullo/otel-workshop
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	go.opentelemetry.io/otel v1.48.0
